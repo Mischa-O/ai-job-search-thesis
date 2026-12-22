@@ -1,0 +1,9 @@
+# Your own search is personal: never commit it to a public copy.
+# In a private copy, delete the lines for what you want to keep in git.
+data/
+postings/
+sources/
+labs/
+emails/
+setup.md
+/overview.html

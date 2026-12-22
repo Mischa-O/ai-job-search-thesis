@@ -1,3 +1,6 @@
+> [!TIP]
+> **This is a fork of [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)** by Mads Lorentzen (MIT licence). It adds **`/thesis-search`**: find a thesis or semester project at your university. [Jump to it](#thesis-search).
+
 <p align="center">
   <img src="assets/readme/hero.svg" alt="AI Job Search. Pip the courier bird carries an application along a flight path to its destination. The job search that runs on your machine." width="100%">
 </p>
@@ -36,6 +39,19 @@
 > This is an independent open-source project and is not affiliated with, endorsed by, sponsored by, or maintained by Anthropic. Anthropic and Claude Code are referenced only to describe the toolchain this workflow uses.
 >
 > This project has **no affiliated cryptocurrency, token, or paid sponsorship program**. Anything claiming otherwise is unauthorized and should be treated as a scam. The only ways to support the project are the Ko-fi link below and contributing on GitHub.
+
+## Thesis search
+
+Looking for a master's or bachelor's **thesis**, or a **semester project**, instead of a job? `/thesis-search` does for research projects what the other commands do for job postings.
+
+- **Finds labs and projects** at your university, reads their pages and forms, and notes what is missing and how to get it.
+- **A local web page** to judge them: group by lab, sort and filter, keys `n` next, `1` `2` `3` interested, `0` reject, `c` copy your decisions.
+- **Application checklist** per lab, copyable as a Markdown task list, with a mark where data is missing.
+- **Your data stays yours:** it lives in `thesis_search/data/`, which git ignores here.
+
+Try it now: open [`thesis_search/examples/overview.example.html`](thesis_search/examples/overview.example.html) in your browser (invented labs, nothing to set up).
+
+Then run `/setup` once (your profile), and `/thesis-search`. It asks about your university the first time; `thesis_search/examples/setup.example.md` shows a filled-in example for ETH Zürich. Details: [`thesis_search/README.md`](thesis_search/README.md).
 
 ## Does it actually work?
 
